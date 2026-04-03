@@ -1,0 +1,24 @@
+{
+  "name": "flight-check-case-mapper",
+  "version": "1.0.0",
+  "description": "飞检案例逆向自查映射器 - 从国家医保局及各地医保局公开的飞行检查通报中，自动提取「违规手段→违规类型→处罚结果」的结构化映射，生成可直接用于医院自查的重点关注清单。",
+  "main": "src/cli-wrapper.js",
+  "bin": {
+    "flight-check": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "flight-check",
+    "medical-insurance",
+    "hospital-compliance",
+    "violation-mapping",
+    "self-inspection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0"
+  }
+}

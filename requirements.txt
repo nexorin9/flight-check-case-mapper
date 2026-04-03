@@ -1,0 +1,5 @@
+# 标准库（无需安装）
+# json, re, csv, collections, datetime, typing - Python 内置
+
+# 可选依赖
+jinja2>=3.0.0        # HTML 报告模板渲染
